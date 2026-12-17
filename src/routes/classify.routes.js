@@ -4,6 +4,6 @@ import { classifyText } from "../controllers/classify.controller.js";
 
 const router = express.Router();
 
-router.post("/text", validateClassifyInput, classifyText);
+router.post("/classify", validateClassifyInput, classifyText);
 
 export default router;
